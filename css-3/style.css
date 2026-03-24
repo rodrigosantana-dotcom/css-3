@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* COR DE FUNDO DA PÁGINA */
+body {
+    background-color: black; /* fundo preto */
+    color: white; /* texto branco */
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* TÍTULO PRINCIPAL */
+h1 {
+    text-align: center; /* centralizado */
+    color: yellow; /* amarelo destaque */
+    font-size: 40px;
+    background-color: #111; /* preto mais claro */
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid yellow;
+    margin-bottom: 20px;
+}
+
+/* SUBTÍTULOS */
+h2 {
+    color: yellow;
+    margin-bottom: 10px;
+}
+
+/* PARÁGRAFOS */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* LINKS */
+a {
+    text-decoration: none; /* tira sublinhado */
+    color: yellow;
+    font-weight: bold;
+}
+
+/* EFEITO QUANDO PASSA O MOUSE */
+a:hover {
+    color: white;
+}
+
+/* CAIXAS / SEÇÕES */
+div {
+    background-color: #111;
+    border: 2px solid yellow;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* IMAGENS */
+img {
+    display: block;
+    margin: 0 auto;
+    border: 3px solid yellow;
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #aaa;
+}
